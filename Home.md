@@ -3,4 +3,3 @@
 
 ### [ERD](https://github.com/f-lab-edu/mitube/wiki/ERD)
 
-### 기술적 이슈와 해결 과정
