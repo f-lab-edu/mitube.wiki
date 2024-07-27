@@ -4,5 +4,3 @@
 ### [ERD](https://github.com/f-lab-edu/mitube/wiki/ERD)
 
 ### 고민했던 이슈
-
-### Use case
